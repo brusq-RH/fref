@@ -1,0 +1,17 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: fez.fze
+  description: fef
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: defer/fref
+spec:
+  type: playbook-project
+  system: f
+  lifecycle: production
+  owner: fez
